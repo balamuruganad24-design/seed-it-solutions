@@ -1,57 +1,46 @@
 # SEED-IT Problem Solving Portfolio
 
-Automated problem solving portfolio & level-by-level algorithmic tracks synced from [SEED-IT Platform](https://seed-it.com).
+Automated problem solving portfolio & level-by-level algorithmic tracks synced from [SEED-IT Platform](https://seedit.site).
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-9%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-7-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-2-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
-
-## Progress by Level
-
-| Level / Track | Solved Problems | Categories Covered |
-| :--- | :---: | :--- |
-| **Level 1** | 9 | General, Math |
+![Total Solved](https://img.shields.io/badge/Solved-10%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-7-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-3-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ### Languages Breakdown
 
-- **PYTHON3**: 5 solutions
-- **PYTHON**: 4 solutions
+- **PYTHON**: 5 solutions
+- **CODE**: 5 solutions
 
 ## Recent Activity
 
-| Date | Problem | Level | Category | Difficulty | Languages | Solution |
+| Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
-| 2026-12-18 | [Q0.10 - Check Odd or Even Number](./Problems/Level-1/Math/Q0.10-check-odd-or-even-number) | Level 1 | Math | `Beginner` | python3 | [View](./Problems/Level-1/Math/Q0.10-check-odd-or-even-number) |
-| 2026-12-18 | [Q0.9 - Print Integer with Explicit Sign](./Problems/Level-1/Math/Q0.9-print-integer-with-explicit-sign) | Level 1 | Math | `Beginner` | python3 | [View](./Problems/Level-1/Math/Q0.9-print-integer-with-explicit-sign) |
-| 2026-12-18 | [Q0.8 - Read and Print Message](./Problems/Level-1/Math/Q0.8-read-and-print-message) | Level 1 | Math | `Beginner` | python3 | [View](./Problems/Level-1/Math/Q0.8-read-and-print-message) |
-| 2026-12-18 | [Q0.7 - Print Float with 3 Decimals](./Problems/Level-1/Math/Q0.7-print-float-with-3-decimals) | Level 1 | Math | `Beginner` | python3 | [View](./Problems/Level-1/Math/Q0.7-print-float-with-3-decimals) |
-| 2026-12-18 | [Q0.5 - Read and Print Integer](./Problems/Level-1/Math/Q0.5-read-and-print-integer) | Level 1 | Math | `Beginner` | python3 | [View](./Problems/Level-1/Math/Q0.5-read-and-print-integer) |
+| 2026-12-18 | [Q0.28 - Maximum of Three Numbers using Ternary](./Problems/Level-1/General/Q0.28-maximum-of-three-numbers-using-ternary) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.28-maximum-of-three-numbers-using-ternary) |
+| 2026-12-18 | [Q0.10 - Check Odd or Even Number](./Problems/Level-1/Math/Q0.10-check-odd-or-even-number) | Level 1 | Math | `Beginner` | code | [View](./Problems/Level-1/Math/Q0.10-check-odd-or-even-number) |
+| 2026-12-18 | [Q0.9 - Print Integer with Explicit Sign](./Problems/Level-1/Math/Q0.9-print-integer-with-explicit-sign) | Level 1 | Math | `Beginner` | code | [View](./Problems/Level-1/Math/Q0.9-print-integer-with-explicit-sign) |
+| 2026-12-18 | [Q0.8 - Read and Print Message](./Problems/Level-1/Math/Q0.8-read-and-print-message) | Level 1 | Math | `Beginner` | code | [View](./Problems/Level-1/Math/Q0.8-read-and-print-message) |
+| 2026-12-18 | [Q0.7 - Print Float with 3 Decimals](./Problems/Level-1/Math/Q0.7-print-float-with-3-decimals) | Level 1 | Math | `Beginner` | code | [View](./Problems/Level-1/Math/Q0.7-print-float-with-3-decimals) |
+| 2026-12-18 | [Q0.5 - Read and Print Integer](./Problems/Level-1/Math/Q0.5-read-and-print-integer) | Level 1 | Math | `Beginner` | code | [View](./Problems/Level-1/Math/Q0.5-read-and-print-integer) |
 | 2026-12-16 | [Q0.2 - Print Newline Escape Sequence](./Problems/Level-1/General/Q0.2-print-newline-escape-sequence) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.2-print-newline-escape-sequence) |
 | 2026-12-16 | [Q0.3 - Print Percent Symbols](./Problems/Level-1/General/Q0.3-print-percent-symbols) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.3-print-percent-symbols) |
 | 2026-12-16 | [Q0.4 - Print Literal Backslash](./Problems/Level-1/Math/Q0.4-print-literal-backslash) | Level 1 | Math | `Beginner` | python | [View](./Problems/Level-1/Math/Q0.4-print-literal-backslash) |
 | 2026-12-16 | [Q0.1 - Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) | Level 1 | Math | `Beginner` | python | [View](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) |
 
-## Problem Index by Level & Category
+## Problem Index by Level
 
 <details open>
-<summary><b>Level 1 (9 Problems)</b></summary>
+<summary><b>Level 1 (10 Problems)</b></summary>
 
-#### General (2)
-
-- [Q0.2 - Print Newline Escape Sequence](./Problems/Level-1/General/Q0.2-print-newline-escape-sequence) — `Easy` (python)
-- [Q0.3 - Print Percent Symbols](./Problems/Level-1/General/Q0.3-print-percent-symbols) — `Easy` (python)
-
-#### Math (7)
-
-- [Q0.1 - Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) — `Beginner` (python)
-- [Q0.4 - Print Literal Backslash](./Problems/Level-1/Math/Q0.4-print-literal-backslash) — `Beginner` (python)
-- [Q0.5 - Read and Print Integer](./Problems/Level-1/Math/Q0.5-read-and-print-integer) — `Beginner` (python3)
-- [Q0.7 - Print Float with 3 Decimals](./Problems/Level-1/Math/Q0.7-print-float-with-3-decimals) — `Beginner` (python3)
-- [Q0.8 - Read and Print Message](./Problems/Level-1/Math/Q0.8-read-and-print-message) — `Beginner` (python3)
-- [Q0.9 - Print Integer with Explicit Sign](./Problems/Level-1/Math/Q0.9-print-integer-with-explicit-sign) — `Beginner` (python3)
-- [Q0.10 - Check Odd or Even Number](./Problems/Level-1/Math/Q0.10-check-odd-or-even-number) — `Beginner` (python3)
+- [Q0.1 — Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) `Beginner` · python
+- [Q0.2 — Print Newline Escape Sequence](./Problems/Level-1/General/Q0.2-print-newline-escape-sequence) `Easy` · python
+- [Q0.3 — Print Percent Symbols](./Problems/Level-1/General/Q0.3-print-percent-symbols) `Easy` · python
+- [Q0.4 — Print Literal Backslash](./Problems/Level-1/Math/Q0.4-print-literal-backslash) `Beginner` · python
+- [Q0.5 — Read and Print Integer](./Problems/Level-1/Math/Q0.5-read-and-print-integer) `Beginner` · code
+- [Q0.7 — Print Float with 3 Decimals](./Problems/Level-1/Math/Q0.7-print-float-with-3-decimals) `Beginner` · code
+- [Q0.8 — Read and Print Message](./Problems/Level-1/Math/Q0.8-read-and-print-message) `Beginner` · code
+- [Q0.9 — Print Integer with Explicit Sign](./Problems/Level-1/Math/Q0.9-print-integer-with-explicit-sign) `Beginner` · code
+- [Q0.10 — Check Odd or Even Number](./Problems/Level-1/Math/Q0.10-check-odd-or-even-number) `Beginner` · code
+- [Q0.28 — Maximum of Three Numbers using Ternary](./Problems/Level-1/General/Q0.28-maximum-of-three-numbers-using-ternary) `Easy` · python
 
 </details>
 
----
-*Maintained automatically by SEED-IT GitHub Sync.*
